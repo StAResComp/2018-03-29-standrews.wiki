@@ -30,3 +30,48 @@
 * The pace was a bit fast, but not too bad.
 * Slightly too fast towards the end, If something foes wrong and a person needs help, they'll miss stuff and may struggle to catch up. Reiterating key points and explanations is important.
 * The material is web-based which makes it a bit difficult to follow.
+
+# Python (Part 1)
+
+## Things learners liked
+
+- Clear + helpful explanations
+- Good help from helpers
+- Help from assistants
+- Good notes
+- Answered questions as we went on; focused on what people were confused about
+- Was good to reach a goal (ending with scripts that work)
+- Nice mix of listening and doing: better than morning
+- Exercises were fun!
+- Introduced technical terminology I wasn't aware of (e.g. iterables, mutability)
+- Very grateful for helpers help with mu Issues with python
+- Good content in python lesson, hope there are more python scripts tomorrow
+- Good to have helpers around & notes on board
+- Great content + delivery of material well paced
+- Good assistance from helpers
+- good content
+- good explanations
+- The materials are well-organised and cover a wide range of concepts
+- The presentor is enthusiastic!
+- Great structure!
+- useful that there were slides
+- Good explanation of how commands work
+
+## Things learners thought we could do better
+
+- short breaks =)
+- Execution is somewhat different from the demonstration
+- Tricky to remember meaning of individual terms, good to have glossary to hand
+- Would be nice to work towards a goal (e.g. writing bash scripts) to guide the previous learning
+- Using the mystery script from supervisor was not very helpful as we have no idea what it does
+- Having time to work through examples such as reversing the string (maybe in a group) would be good
+- Tricky to type + listen at the same time
+- Could have more idea what the vocabulary is, and then more on what this can be used for
+- Too much on data visualisation
+- Would have liked more on libraries, file I/O
+- Please! Tea/coffee with lunch!
+- Also, please let us have tea/coffee when it arrives! (and when it is scheduled in th the timetable)! =)
+- More time for the Newton exercise
+- presenting python loops for strings rather than seq as a first introduction seems confusing to me: it is more natural for me to think about looping over numbers
+- Perhaps anaconda installation manual should be revised as it didn't work on Windows 10 (64x)
+- Again most difficult part (the plotting script) was just before break, so a bit rushed

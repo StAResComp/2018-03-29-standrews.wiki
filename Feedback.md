@@ -18,3 +18,15 @@
 * Help wonderfully structured.
 
 ## Things learners thought we could do better
+
+* Would be nice to have additional exercises @ each section, so that those who have done them can carry on. Some advice at the start about how to take notes (and what is available/will be shared would help keep everyone on track.
+* I'd ideally spend more time on shells and what else can be done with them. Then again, I suppose I can google it later!
+* The pace could be a bit faster for me but I think it is rather appropriate for most participants! Great job 😄
+* Could spend less time on covering the very basics and more time on loops and writing scripts. Would have been more useful personally to spend most of the time on this.
+* Shell script part was a bit rushed while this was the hardest and most relevant part for me.
+* More clarity for introductory material. Wasn't logical at first.
+* Fine for me
+* Sometimes too fast skipping through the scripts.
+* The pace was a bit fast, but not too bad.
+* Slightly too fast towards the end, If something foes wrong and a person needs help, they'll miss stuff and may struggle to catch up. Reiterating key points and explanations is important.
+* The material is web-based which makes it a bit difficult to follow.

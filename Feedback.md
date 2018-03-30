@@ -75,3 +75,25 @@
 - presenting python loops for strings rather than seq as a first introduction seems confusing to me: it is more natural for me to think about looping over numbers
 - Perhaps anaconda installation manual should be revised as it didn't work on Windows 10 (64x)
 - Again most difficult part (the plotting script) was just before break, so a bit rushed
+
+# Version control with Git
+
+## Things learners liked
+- clear, fun, and interactive
+- Awesome! This was really helpful!
+- good exercises, good explanations, good materials, good help 
+- very good content. Enjoyed highly entertaining file contents!
+- clear description of difficult concepts; good visual aid of processes
+- well paced intro to GitHub that resolved issues I have previously misunderstood
+- Good structure and well paced. It was helpful to have a collaborative exercise!
+- The demonstration of how powerful Git is for collaboration with others was very nice. Many thanks
+- Great! The group work part was very useful - allows to troubleshoot problems we are sure to have.
+
+## Things learners thought we could do better
+- Nothing!
+- Can't think of anything
+- perhaps some more time to catch up
+- pace slightly too fast, sometimes particularly for slow typers
+- probably would manage to fit in one more exercise in the time given; would be interested in seeing other (non-text) file formats used with github
+- Maybe give a bit more time to people to actually keep up (just pause every now and then to check everyone is on the same page) 
+- still a bit confused how "other" files can be used with this. When is nano necessary, and when can we use other types of files?

@@ -119,7 +119,8 @@
 - Good - Jupyter looks really useful + making a simple script/program was great
 - Good helpers!
 
-## Things learners thought we could do better
+
+## Things learners thought we could do better
 
 - The swap (.,.) example was a little too convoluted (esp. late in the day) - almost missed the actual point
 - Would be great to receive a bullet-point outline of what we have done right after workshop; one or two words about ow the parts connect

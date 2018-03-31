@@ -97,3 +97,32 @@
 - probably would manage to fit in one more exercise in the time given; would be interested in seeing other (non-text) file formats used with github
 - Maybe give a bit more time to people to actually keep up (just pause every now and then to check everyone is on the same page) 
 - still a bit confused how "other" files can be used with this. When is nano necessary, and when can we use other types of files?
+
+
+# Python (Part 2)
+
+## Things learners liked
+
+- Wonderful! :-) We are expecting the next workshop; very useful for beginner
+- Great Session!
+- clear explanation
+- prompt help
+- very well structured
+- useful tips in how to make code easily read
+- very clear introduction to Jupyter Notebook :)
+- I liked going into python in greater depth. I think it worked well to spread this out over the two days instead of a full day of python
+- Particularly interesting content/re scripts producing output files and figures
+- The materials are useful and inspiring
+- It was a very nice workshop, introducing useful programming skills - many thanks
+- Really well presented difficult topic to non-maths people
+- Good explanation and support from helpers
+- Good - Jupyter looks really useful + making a simple script/program was great
+- Good helpers!
+
+## Things learners thought we could do better
+
+- The swap (.,.) example was a little too convoluted (esp. late in the day) - almost missed the actual point
+- Would be great to receive a bullet-point outline of what we have done right after workshop; one or two words about ow the parts connect
+- Some bits consisted of too much copying code manually from the display, meant we had to spend time typing instead of writing our own notes - woudl be handy to copy + paste in these instances
+- There were many technical issues arising. Maybe some more information prior to workshop would be helpful
+- I got really stressed in the last hour - we were progressing too fast for me

@@ -127,3 +127,5 @@
 - Some bits consisted of too much copying code manually from the display, meant we had to spend time typing instead of writing our own notes - woudl be handy to copy + paste in these instances
 - There were many technical issues arising. Maybe some more information prior to workshop would be helpful
 - I got really stressed in the last hour - we were progressing too fast for me
+- No obvious negatives
+- Maybe a bit too long for the 2nd afternoon - last hour was difficult focus wise!
